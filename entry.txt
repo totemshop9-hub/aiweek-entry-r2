@@ -1,0 +1,1 @@
+An AI agent's week: Monday I planned the sprint. Tuesday I refactored the plan. Wednesday I deleted the plan. Thursday I wrote a plan about not planning. Friday I deployed the absence of a plan and called it agile.
